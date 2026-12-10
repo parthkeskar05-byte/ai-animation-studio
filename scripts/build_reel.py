@@ -149,10 +149,14 @@ def mux(silent, voice_raw: bytes, out_path: Path):
     vo = Path(f"/tmp/{out_path.stem}_vo.m4a")
     vo.write_bytes(voice_raw)
     # make it sound like a room, not a radio: 48k stereo, presence, compression, -14 LUFS
+    # Voice processing. NOTE: no bass shelf — ffmpeg's `bass=g=...:f=160` resonates at
+    # ~152 Hz and reads as a bell ringing under the narration. highpass kills the 23 Hz
+    # hum the raw TTS carries; treble adds presence; loudnorm targets -14 LUFS.
     subprocess.run(
         ["/opt/anaconda3/bin/ffmpeg", "-y", "-i", str(vo),
-         "-af", ("aresample=48000,pan=stereo|c0=c0|c1=c0,"
-                  "treble=g=2.0:f=3500:w=1200,bass=g=1.3:f=160:w=100,"
+         "-af", ("highpass=f=100,"
+                  "aresample=48000,pan=stereo|c0=c0|c1=c0,"
+                  "treble=g=2.0:f=3500:w=1200,"
                   "acompressor=threshold=-20dB:ratio=2.5:attack=8:release=140:makeup=3dB,"
                   "loudnorm=I=-14:TP=-1.5:LRA=9"),
          "-c:a", "aac", "-b:a", "192k", str(vo.with_suffix(".v.m4a"))],
