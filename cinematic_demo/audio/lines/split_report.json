@@ -1,0 +1,211 @@
+[
+ {
+  "id": 1,
+  "take": "T01_cold_open",
+  "start": 0.0,
+  "end": 5.091,
+  "speech_s": 4.17,
+  "letters": 60,
+  "lps": 14.39,
+  "text": "December 17th, 1903. A windy beach in North Carolina.",
+  "flag": false
+ },
+ {
+  "id": 2,
+  "take": "T01_cold_open",
+  "start": 5.091,
+  "end": 8.309,
+  "speech_s": 2.36,
+  "letters": 37,
+  "lps": 15.67,
+  "text": "A machine of spruce and cloth leaves the sand.",
+  "flag": false
+ },
+ {
+  "id": 3,
+  "take": "T01_cold_open",
+  "start": 8.309,
+  "end": 11.782,
+  "speech_s": 2.35,
+  "letters": 36,
+  "lps": 15.32,
+  "text": "Twelve seconds. One hundred and twenty feet.",
+  "flag": false
+ },
+ {
+  "id": 4,
+  "take": "T01_cold_open",
+  "start": 11.782,
+  "end": 15.253,
+  "speech_s": 2.98,
+  "letters": 46,
+  "lps": 15.42,
+  "text": "The man who took this picture had never taken one before.",
+  "flag": false
+ },
+ {
+  "id": 5,
+  "take": "T02_dayton",
+  "start": 0.0,
+  "end": 5.06,
+  "speech_s": 4.15,
+  "letters": 54,
+  "lps": 13.0,
+  "text": "Four years earlier, two brothers ran a bicycle shop in Dayton, Ohio.",
+  "flag": false
+ },
+ {
+  "id": 6,
+  "take": "T02_dayton",
+  "start": 5.06,
+  "end": 8.949,
+  "speech_s": 2.8,
+  "letters": 50,
+  "lps": 17.88,
+  "text": "Wilbur and Orville Wright. Neither had a high school diploma.",
+  "flag": false
+ },
+ {
+  "id": 7,
+  "take": "T02_dayton",
+  "start": 8.949,
+  "end": 14.412,
+  "speech_s": 4.4,
+  "letters": 73,
+  "lps": 16.61,
+  "text": "In 1899, Wilbur wrote to the Smithsonian for everything it had on flight.",
+  "flag": false
+ },
+ {
+  "id": 8,
+  "take": "T02_dayton",
+  "start": 14.412,
+  "end": 17.901,
+  "speech_s": 2.54,
+  "letters": 34,
+  "lps": 13.39,
+  "text": "I am an enthusiast, he wrote, but not a crank.",
+  "flag": false
+ },
+ {
+  "id": 9,
+  "take": "T03_the_rival",
+  "start": 0.0,
+  "end": 5.104,
+  "speech_s": 4.24,
+  "letters": 65,
+  "lps": 15.34,
+  "text": "The man in charge there, Samuel Langley, was building a flying machine of his own.",
+  "flag": false
+ },
+ {
+  "id": 10,
+  "take": "T03_the_rival",
+  "start": 5.104,
+  "end": 8.688,
+  "speech_s": 2.72,
+  "letters": 43,
+  "lps": 15.8,
+  "text": "The War Department gave him fifty thousand dollars.",
+  "flag": false
+ },
+ {
+  "id": 11,
+  "take": "T03_the_rival",
+  "start": 8.688,
+  "end": 16.102,
+  "speech_s": 5.88,
+  "letters": 97,
+  "lps": 16.51,
+  "text": "On October 7th, 1903, it launched from a houseboat on the Potomac, and dropped straight into the river.",
+  "flag": false
+ },
+ {
+  "id": 12,
+  "take": "T03_the_rival",
+  "start": 16.102,
+  "end": 22.206,
+  "speech_s": 5.01,
+  "letters": 78,
+  "lps": 15.57,
+  "text": "Two days later, The New York Times said a real flying machine might take one to ten million years.",
+  "flag": false
+ },
+ {
+  "id": 13,
+  "take": "T03_the_rival",
+  "start": 22.206,
+  "end": 27.214,
+  "speech_s": 3.77,
+  "letters": 52,
+  "lps": 13.79,
+  "text": "On December 8th, Langley tried again. Same river. Same result.",
+  "flag": false
+ },
+ {
+  "id": 14,
+  "take": "T04_kitty_hawk",
+  "start": 0.0,
+  "end": 3.536,
+  "speech_s": 2.87,
+  "letters": 49,
+  "lps": 17.07,
+  "text": "Nine days later, the Wright brothers were back on that beach.",
+  "flag": false
+ },
+ {
+  "id": 15,
+  "take": "T04_kitty_hawk",
+  "start": 3.536,
+  "end": 7.069,
+  "speech_s": 2.67,
+  "letters": 47,
+  "lps": 17.61,
+  "text": "Their whole effort had cost less than a thousand dollars.",
+  "flag": false
+ },
+ {
+  "id": 16,
+  "take": "T04_kitty_hawk",
+  "start": 7.069,
+  "end": 12.186,
+  "speech_s": 3.78,
+  "letters": 55,
+  "lps": 14.57,
+  "text": "Orville flew first. By noon, Wilbur stayed up for fifty-nine seconds.",
+  "flag": false
+ },
+ {
+  "id": 17,
+  "take": "T04_kitty_hawk",
+  "start": 12.186,
+  "end": 17.051,
+  "speech_s": 3.62,
+  "letters": 54,
+  "lps": 14.93,
+  "text": "They wired their father: Success. Four flights. Home for Christmas.",
+  "flag": false
+ },
+ {
+  "id": 18,
+  "take": "T05_close",
+  "start": 0.0,
+  "end": 4.185,
+  "speech_s": 3.53,
+  "letters": 58,
+  "lps": 16.41,
+  "text": "The government spent fifty thousand dollars, and got a wreck in a river.",
+  "flag": false
+ },
+ {
+  "id": 19,
+  "take": "T05_close",
+  "start": 4.185,
+  "end": 8.508,
+  "speech_s": 3.63,
+  "letters": 53,
+  "lps": 14.62,
+  "text": "Two bicycle mechanics spent less than a thousand, and got the sky.",
+  "flag": false
+ }
+]

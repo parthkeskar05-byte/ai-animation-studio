@@ -1,0 +1,60 @@
+{
+  "_comment": "Copy to config.json and fill in your values. Never commit real credentials.",
+  "channel": {
+    "name": "YOUR_CHANNEL_NAME",
+    "niche": "YOUR_NICHE",
+    "description": "Auto-generated long-form videos + Shorts, cross-posted to Instagram Reels.",
+    "uploadTimeLocal": "09:00",
+    "timezone": "America/New_York",
+    "defaultPrivacy": "public",
+    "categoryId": "22",
+    "language": "en"
+  },
+  "browser": {
+    "profile": "/Users/parth/Library/Application Support/Google/Chrome",
+    "profileDir": "Default",
+    "headless": false,
+    "slowMo": 100,
+    "timeoutMs": 120000
+  },
+  "paths": {
+    "ffmpeg": "/opt/anaconda3/bin/ffmpeg",
+    "ffprobe": "/opt/anaconda3/bin/ffprobe",
+    "python": "/Users/parth/.pyenv/shims/python3",
+    "node": "/opt/homebrew/bin/node",
+    "workDir": "/Users/parth/auto-youtube/output",
+    "backgroundsDir": "/Users/parth/auto-youtube/assets/backgrounds",
+    "musicDir": "/Users/parth/auto-youtube/assets/music",
+    "logDir": "/Users/parth/auto-youtube/logs"
+  },
+  "tts": {
+    "voice": "en-US-GuyMultilingualNeural",
+    "rate": "+10%",
+    "volume": "+0%",
+    "pitch": "+0Hz"
+  },
+  "video": {
+    "longForm": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "minDurationSec": 300,
+      "targetDurationSec": 600
+    },
+    "shorts": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "maxDurationSec": 58
+    }
+  },
+  "instagram": {
+    "shareToReels": true,
+    "captionSuffix": "\n\n#reels #instareels #automation"
+  },
+  "scheduling": {
+    "enabled": true,
+    "cron": "0 9 * * *",
+    "launchdPlist": "com.parth.autoyoutube.daily.plist"
+  }
+}

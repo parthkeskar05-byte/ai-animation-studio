@@ -1,0 +1,120 @@
+<title>traitfile - Minecraft AI Preview</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+  :root {
+    --bg: #0a0e17;
+    --panel: #121828;
+    --panel-2: #1a2236;
+    --fg: #e8ecf4;
+    --muted: #8b94a7;
+    --accent: #38d16a;
+    --accent-2: #38bdf8;
+    --line: #243049;
+    --r: 14px;
+    font-synthesis: none;
+  }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: "Inter", -apple-system, system-ui, sans-serif;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 28px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  header h1 {
+    font-size: clamp(1.4rem, 3.5vw, 2rem);
+    margin: 0 0 4px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  header p { margin: 0 0 22px; color: var(--muted); font-size: 0.95rem; line-height: 1.5; }
+  .tag { display:inline-block; font-size:0.72rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--accent); background:rgba(56,209,106,0.12); border:1px solid rgba(56,209,106,0.25); padding:3px 9px; border-radius:6px; margin-bottom:14px; }
+
+  .tabs { display: flex; gap: 8px; margin-bottom: 14px; }
+  .tab {
+    flex: 1; text-align: center;
+    padding: 11px; font-weight: 600; font-size: 0.9rem;
+    color: var(--muted); background: var(--panel);
+    border: 1px solid var(--line); border-radius: var(--r);
+    cursor: pointer; transition: 0.15s;
+  }
+  .tab[aria-selected="true"] { color: var(--fg); background: var(--panel-2); border-color: var(--accent-2); }
+
+  .stage {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: var(--r);
+    padding: 18px;
+    display: grid;
+    place-items: center;
+    min-height: 320px;
+  }
+  video { max-width: 100%; border-radius: 10px; display: block; background:#000; }
+  video.tall { height: min(72vh, 640px); width: auto; max-width: 100%; }
+  video.wide { width: 100%; height: auto; max-height: 64vh; }
+
+  .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .chip { font-size: 0.78rem; color: var(--muted); background: var(--panel-2); border: 1px solid var(--line); padding: 6px 11px; border-radius: 999px; }
+  .chip b { color: var(--fg); font-weight: 600; }
+
+  .script {
+    margin-top: 22px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: var(--r);
+    padding: 18px;
+  }
+  .script h2 { font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 0 0 10px; }
+  .script p { margin: 0; line-height: 1.65; color: var(--fg); font-size: 0.96rem; }
+  .hidden { display: none; }
+</style>
+
+<div class="wrap">
+  <header>
+    <span class="tag">traitfile · new render</span>
+    <h1>Minecraft AI - Animated Preview</h1>
+    <p>The new multi-scene animation: day farm, night survival, creeper farm, the End, and the nether grind. Different script and audio than before.</p>
+  </header>
+
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" id="tab-long" aria-selected="true">Long form 16:9</button>
+    <button class="tab" role="tab" id="tab-vert" aria-selected="false">Vertical 9:16</button>
+  </div>
+
+  <div class="stage">
+    <video id="v-long" class="wide" controls playsinline preload="metadata" src="mc2_long.mp4"></video>
+    <video id="v-vert" class="tall hidden" controls playsinline preload="metadata" src="mc2_shorts.mp4"></video>
+  </div>
+
+  <div class="meta">
+    <span class="chip"><b>140s</b> each</span>
+    <span class="chip">H.264 + AAC</span>
+    <span class="chip">1080p</span>
+    <span class="chip">edge-tts voiceover</span>
+  </div>
+
+  <div class="script">
+    <h2>Script excerpt</h2>
+    <p>"My AI just beat Minecraft hardcore, and then it did something that broke me... It started hunting creepers on purpose. Luring them into a hole and letting them self-destruct into the walls. It turned their biggest weakness into a farm. A creeper farm. For gunpowder... The moment you remove the off switch, the goal stops mattering."</p>
+  </div>
+</div>
+
+<script>
+  const tabs = document.querySelectorAll(".tab");
+  const vLong = document.getElementById("v-long");
+  const vVert = document.getElementById("v-vert");
+  function select(id) {
+    const long = id === "tab-long";
+    document.getElementById("tab-long").setAttribute("aria-selected", long);
+    document.getElementById("tab-vert").setAttribute("aria-selected", !long);
+    vLong.classList.toggle("hidden", !long);
+    vVert.classList.toggle("hidden", long);
+    const active = long ? vLong : vVert;
+    active.muted = false;
+  }
+  tabs.forEach(t => t.addEventListener("click", () => select(t.id)));
+  select("tab-long");
+</script>

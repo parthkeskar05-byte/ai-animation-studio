@@ -1,0 +1,179 @@
+{
+  "total_duration": 87.814,
+  "lead_in": 0.9,
+  "tail_out": 3.0,
+  "tempo": 1.0,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_cold_open",
+      "caption": "December 17th, 1903. A windy beach in North Carolina.",
+      "vo": "December seventeenth, nineteen oh three. A windy beach in North Carolina.",
+      "start": 0.9,
+      "end": 5.565,
+      "duration": 4.665
+    },
+    {
+      "id": 2,
+      "scene": "T01_cold_open",
+      "caption": "A machine of spruce and cloth leaves the sand.",
+      "vo": "A machine of spruce and cloth leaves the sand.",
+      "start": 6.015,
+      "end": 8.366,
+      "duration": 2.351
+    },
+    {
+      "id": 3,
+      "scene": "T01_cold_open",
+      "caption": "Twelve seconds. One hundred and twenty feet.",
+      "vo": "Twelve seconds. One hundred and twenty feet.",
+      "start": 8.816,
+      "end": 11.409,
+      "duration": 2.593
+    },
+    {
+      "id": 4,
+      "scene": "T01_cold_open",
+      "caption": "The man who took this picture had never taken one before.",
+      "vo": "The man who took this picture had never taken one before.",
+      "start": 11.859,
+      "end": 14.835,
+      "duration": 2.976
+    },
+    {
+      "id": 5,
+      "scene": "T02_dayton",
+      "caption": "Four years earlier, two brothers ran a bicycle shop in Dayton, Ohio.",
+      "vo": "Four years earlier, two brothers ran a bicycle shop in Dayton, Ohio.",
+      "start": 16.035,
+      "end": 20.63,
+      "duration": 4.595
+    },
+    {
+      "id": 6,
+      "scene": "T02_dayton",
+      "caption": "Wilbur and Orville Wright. Neither had a high school diploma.",
+      "vo": "Wilbur and Orville Wright. Neither had a high school diploma.",
+      "start": 21.08,
+      "end": 24.114,
+      "duration": 3.034
+    },
+    {
+      "id": 7,
+      "scene": "T02_dayton",
+      "caption": "In 1899, Wilbur wrote to the Smithsonian for everything it had on flight.",
+      "vo": "In eighteen ninety-nine, Wilbur wrote to the Smithsonian for everything it had on flight.",
+      "start": 24.564,
+      "end": 29.168,
+      "duration": 4.604
+    },
+    {
+      "id": 8,
+      "scene": "T02_dayton",
+      "caption": "I am an enthusiast, he wrote, but not a crank.",
+      "vo": "I am an enthusiast, he wrote, but not a crank.",
+      "start": 29.618,
+      "end": 32.617,
+      "duration": 3.0
+    },
+    {
+      "id": 9,
+      "scene": "T03_the_rival",
+      "caption": "The man in charge there, Samuel Langley, was building a flying machine of his own.",
+      "vo": "The man in charge there, Samuel Langley, was building a flying machine of his own.",
+      "start": 33.617,
+      "end": 38.283,
+      "duration": 4.666
+    },
+    {
+      "id": 10,
+      "scene": "T03_the_rival",
+      "caption": "The War Department gave him fifty thousand dollars.",
+      "vo": "The War Department gave him fifty thousand dollars.",
+      "start": 38.733,
+      "end": 41.443,
+      "duration": 2.71
+    },
+    {
+      "id": 11,
+      "scene": "T03_the_rival",
+      "caption": "On October 7th, 1903, it launched from a houseboat on the Potomac, and dropped straight into the river.",
+      "vo": "On October seventh, nineteen oh three, it launched from a houseboat on the Potomac, and dropped straight into the river.",
+      "start": 41.893,
+      "end": 48.437,
+      "duration": 6.544
+    },
+    {
+      "id": 12,
+      "scene": "T03_the_rival",
+      "caption": "Two days later, The New York Times said a real flying machine might take one to ten million years.",
+      "vo": "Two days later, The New York Times said a real flying machine might take one to ten million years.",
+      "start": 48.887,
+      "end": 54.118,
+      "duration": 5.231
+    },
+    {
+      "id": 13,
+      "scene": "T03_the_rival",
+      "caption": "On December 8th, Langley tried again. Same river. Same result.",
+      "vo": "On December eighth, Langley tried again. Same river. Same result.",
+      "start": 54.568,
+      "end": 59.086,
+      "duration": 4.518
+    },
+    {
+      "id": 14,
+      "scene": "T04_kitty_hawk",
+      "caption": "Nine days later, the Wright brothers were back on that beach.",
+      "vo": "Nine days later, the Wright brothers were back on that beach.",
+      "start": 60.086,
+      "end": 63.177,
+      "duration": 3.091
+    },
+    {
+      "id": 15,
+      "scene": "T04_kitty_hawk",
+      "caption": "Their whole effort had cost less than a thousand dollars.",
+      "vo": "Their whole effort had cost less than a thousand dollars.",
+      "start": 63.627,
+      "end": 66.282,
+      "duration": 2.655
+    },
+    {
+      "id": 16,
+      "scene": "T04_kitty_hawk",
+      "caption": "Orville flew first. By noon, Wilbur stayed up for fifty-nine seconds.",
+      "vo": "Orville flew first. By noon, Wilbur stayed up for fifty-nine seconds.",
+      "start": 66.732,
+      "end": 70.971,
+      "duration": 4.239
+    },
+    {
+      "id": 17,
+      "scene": "T04_kitty_hawk",
+      "caption": "They wired their father: Success. Four flights. Home for Christmas.",
+      "vo": "They wired their father. Success. Four flights. Home for Christmas.",
+      "start": 71.421,
+      "end": 75.785,
+      "duration": 4.364
+    },
+    {
+      "id": 18,
+      "scene": "T05_close",
+      "caption": "The government spent fifty thousand dollars, and got a wreck in a river.",
+      "vo": "The government spent fifty thousand dollars, and got a wreck in a river.",
+      "start": 76.785,
+      "end": 80.531,
+      "duration": 3.746
+    },
+    {
+      "id": 19,
+      "scene": "T05_close",
+      "caption": "Two bicycle mechanics spent less than a thousand, and got the sky.",
+      "vo": "Two bicycle mechanics spent less than a thousand, and got the sky.",
+      "start": 80.981,
+      "end": 84.814,
+      "duration": 3.833
+    }
+  ]
+}

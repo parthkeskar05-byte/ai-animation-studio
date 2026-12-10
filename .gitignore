@@ -1,0 +1,37 @@
+# --- Secrets & credentials: NEVER commit ---
+config/config.json
+config/youtube_client_secrets.json
+config/youtube_token.json
+config/youtube_token*.json
+config/one_*.json
+**/client_secrets*.json
+**/token.json
+.env
+.env.*
+.omniroute/.env
+
+# --- Browser automation profiles ---
+.brahma_ai/
+playwright_profile/
+**/playwright_profile/
+
+# --- Rendered output (large, regenerable) ---
+output/
+remotion/out/
+remotion/node_modules/
+remotion/.remotion/
+*.mp4
+!docs/*.mp4
+
+# --- Studios & runtimes ---
+.favstash-studio/
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+
+# --- OS / editor ---
+.DS_Store
+*.log
+logs/

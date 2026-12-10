@@ -1,0 +1,114 @@
+<title>The 6-Agent Animation Studio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+:root {
+  --bg: #07090f;
+  --panel: #101521;
+  --panel-2: #161d2e;
+  --fg: #f2f5fa;
+  --muted: #8d96ab;
+  --accent: #4ade80;
+  --line: #1d2537;
+  --r: 16px;
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --bg: #f6f7f9; --panel: #ffffff; --panel-2: #eef1f6; --fg: #0d1220;
+    --muted: #5b6478; --line: #dde2ec;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #07090f; --panel: #101521; --panel-2: #161d2e; --fg: #f2f5fa;
+  --muted: #8d96ab; --line: #1d2537;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--fg);
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", system-ui, sans-serif;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 40px 72px;
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.6;
+}
+.wrap { max-width: 640px; margin: 0 auto; }
+.eyebrow { font-family: ui-monospace, Menlo, monospace; font-size: 12px; letter-spacing: .18em;
+  text-transform: uppercase; color: var(--accent); margin-bottom: 14px; }
+h1 { font-size: clamp(2rem, 8vw, 3.1rem); line-height: 1.05; letter-spacing: -0.03em;
+  margin: 0 0 16px; font-weight: 800; }
+h1 em { font-style: normal; color: var(--accent); }
+.lede { font-size: 1.08rem; color: var(--muted); margin: 0 0 28px; max-width: 52ch; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--r);
+  padding: 22px; margin-bottom: 12px; }
+.card h2 { font-size: 1.05rem; margin: 0 0 6px; font-weight: 700; }
+.card p { margin: 0; color: var(--muted); font-size: .95rem; }
+.grid { display: grid; gap: 12px; grid-template-columns: 1fr 1fr; }
+.agent { display: flex; gap: 12px; align-items: flex-start; }
+.num { font-family: ui-monospace, Menlo, monospace; font-size: .8rem; color: var(--accent);
+  background: rgba(74,222,128,.12); border-radius: 8px; padding: 2px 8px; }
+.cta { background: var(--accent); color: #04120a; border-radius: var(--r); padding: 20px;
+  text-align: center; margin: 28px 0 14px; font-weight: 700; font-size: 1.15rem;
+  box-shadow: 0 12px 40px -8px rgba(74,222,128,.45); }
+.sub { text-align: center; color: var(--muted); font-size: .9rem; margin: 0 0 32px; }
+.steps { counter-reset: s; list-style: none; padding: 0; margin: 0; }
+.steps li { position: relative; padding-left: 40px; margin-bottom: 14px; color: var(--muted); }
+.steps li::before { counter-increment: s; content: counter(s); position: absolute; left: 0; top: 0;
+  width: 26px; height: 26px; border-radius: 8px; background: var(--panel-2); color: var(--accent);
+  font-family: ui-monospace, Menlo, monospace; font-size: .8rem; display: flex;
+  align-items: center; justify-content: center; }
+.steps li b { color: var(--fg); font-weight: 600; }
+ul.feat { list-style: none; padding: 0; margin: 0; }
+ul.feat li { padding: 9px 0 9px 26px; position: relative; color: var(--muted); font-size: .95rem;
+  border-bottom: 1px solid var(--line); }
+ul.feat li:last-child { border-bottom: 0; }
+ul.feat li::before { content: "✓"; position: absolute; left: 2px; color: var(--accent); font-weight: 700; }
+.hr { height: 1px; background: var(--line); margin: 26px 0; }
+.foot { text-align: center; color: var(--muted); font-size: .82rem; }
+@media (max-width: 520px) {
+  .grid { grid-template-columns: 1fr; }
+}
+</style>
+<div class="wrap">
+  <div class="eyebrow">// Comment "CLAUDE" to get this</div>
+  <h1>Your own <em>AI animation studio</em>, running while you sleep.</h1>
+  <p class="lede">Six agents. One workflow. It writes the script, designs the characters,
+    renders every frame in code, mixes the audio, and publishes to YouTube and Instagram —
+    fully unattended. Here's the exact stack.</p>
+
+  <div class="card">
+    <h2>What you're getting</h2>
+    <ul class="feat">
+      <li>All 6 agent prompts (Director → Publisher)</li>
+      <li>Workflow + tool setup script</li>
+      <li>The code-to-video render engine</li>
+      <li>Example project files</li>
+      <li>Publishing & growth plan</li>
+    </ul>
+  </div>
+
+  <div class="grid">
+    <div class="card"><div class="agent"><span class="num">01</span><div><h2>Director</h2><p>Plans the story & episodes</p></div></div></div>
+    <div class="card"><div class="agent"><span class="num">02</span><div><h2>Writer</h2><p>Writes full script & dialogue</p></div></div></div>
+    <div class="card"><div class="agent"><span class="num">03</span><div><h2>Character</h2><p>Designs consistent assets</p></div></div></div>
+    <div class="card"><div class="agent"><span class="num">04</span><div><h2>Animator</h2><p>Turns scenes into motion</p></div></div></div>
+    <div class="card"><div class="agent"><span class="num">05</span><div><h2>Editor</h2><p>Assembles video + audio</p></div></div></div>
+    <div class="card"><div class="agent"><span class="num">06</span><div><h2>Publisher</h2><p>Posts, tracks & grows</p></div></div></div>
+  </div>
+
+  <div class="cta">Comment “CLAUDE” and it's yours</div>
+  <p class="sub">The reply lands in your notifications instantly — no email, no form.</p>
+
+  <div class="hr"></div>
+
+  <div class="card">
+    <h2>How to set it up (10 minutes)</h2>
+    <ol class="steps">
+      <li><b>Comment the keyword</b> on any video — the bot replies with the link.</li>
+      <li><b>Open the link</b> and grab the 6-agent prompt pack.</li>
+      <li><b>Drop the prompts</b> into your agent runner.</li>
+      <li><b>Add your topic</b> in one line — the studio handles the rest.</li>
+    </ol>
+  </div>
+
+  <p class="foot">Built with a local agent harness · Remotion · edge-tts · YouTube Data API v3</p>
+</div>

@@ -1,0 +1,97 @@
+[
+  {
+    "slug": "reel_automated_job",
+    "title": "I Automated My Entire Job",
+    "script": "I automated my entire job and my boss has no idea. Six agents. Zero humans. Every task written by Claude. The Director watches my calendar, the Writer drafts all my reports, the Coder fixes my tickets. Before meetings it preps my notes, before standup it writes my updates. All unattended. It ran eight hundred tasks last month without me opening a laptop. Every report. Every ticket. Every email. Automated. And it logs every decision so nothing sleeps in the dark. Four hours a day returned. Zero meetings missed. One promotion. All before my review. The agents don't sleep. So neither do you. Comment CLAUDE and I'll send you the full six agent stack.",
+    "agents": [
+      { "name": "Director", "role": "Watches calendar & priorities", "stat": "1 inbox" },
+      { "name": "Writer", "role": "Drafts reports & updates", "stat": "300 docs" },
+      { "name": "Coder", "role": "Fixes tickets & scripts", "stat": "800 builds" },
+      { "name": "Researcher", "role": "Gathers meeting briefs", "stat": "42 briefs" },
+      { "name": "Editor", "role": "Polishes every deliverable", "stat": "-14 LUFS" },
+      { "name": "Publisher", "role": "Posts & tracks results", "stat": "1 promo" }
+    ],
+    "stats": [
+      { "value": "6", "label": "Agents running" },
+      { "value": "800", "label": "Tasks automated" },
+      { "value": "4", "label": "Hours returned daily" },
+      { "value": "0", "label": "Meetings missed" }
+    ]
+  },
+  {
+    "slug": "reel_500_jobs",
+    "title": "My AI Applied To 500 Jobs",
+    "script": "My AI applied to five hundred jobs while I slept. Six agents. Zero humans. Every application written by Claude. The Scraper pulls fresh listings, the Writer tailors each cover letter, the Applier fills every form. The Tracker watches every reply and the Analyst ranks every offer. All unattended. It ran twelve hundred tasks last night without me opening a laptop. Every cover letter. Every application. Every follow-up. Automated. And it logs every decision so nothing sleeps in the dark. Five hundred applications. Eleven interviews. One offer. All before I woke up. The agents don't sleep. So you don't have to either. Comment CLAUDE and I'll send you the full six agent stack.",
+    "agents": [
+      { "name": "Scraper", "role": "Pulls fresh job listings", "stat": "500 found" },
+      { "name": "Writer", "role": "Tailors every letter", "stat": "500 letters" },
+      { "name": "Applier", "role": "Fills every form", "stat": "500 sent" },
+      { "name": "Tracker", "role": "Watches every reply", "stat": "11 calls" },
+      { "name": "Analyst", "role": "Ranks every offer", "stat": "1 offer" },
+      { "name": "Publisher", "role": "Posts & tracks", "stat": "1 inbox" }
+    ],
+    "stats": [
+      { "value": "500", "label": "Applications sent" },
+      { "value": "11", "label": "Interviews booked" },
+      { "value": "1", "label": "Offer in hand" },
+      { "value": "0", "label": "Hours spent" }
+    ]
+  },
+  {
+    "slug": "reel_faceless_channel",
+    "title": "I Built A Faceless Channel",
+    "script": "I built a faceless YouTube channel in a weekend. Six agents. Zero humans. Every video written by Claude. The Researcher finds trending topics, the Writer scripts every episode, the Animator renders every frame. The Editor mixes the audio and the Publisher schedules every upload. All unattended. It ran three hundred tasks last night without me opening a laptop. Every script. Every render. Every upload. Automated. And it logs every decision so nothing sleeps in the dark. Nine episodes live. Two thousand subscribers. One video monetized. All before I woke up. The agents don't sleep. So you shouldn't either. Comment CLAUDE and I'll send you the full six agent stack.",
+    "agents": [
+      { "name": "Researcher", "role": "Finds trending topics", "stat": "30 topics" },
+      { "name": "Writer", "role": "Scripts every episode", "stat": "9 scripts" },
+      { "name": "Animator", "role": "Renders every frame", "stat": "9 videos" },
+      { "name": "Editor", "role": "Mixes audio & cuts", "stat": "-14 LUFS" },
+      { "name": "Publisher", "role": "Schedules uploads", "stat": "9 live" },
+      { "name": "Broadcaster", "role": "Cross-posts everywhere", "stat": "2 platforms" }
+    ],
+    "stats": [
+      { "value": "9", "label": "Episodes live" },
+      { "value": "2000", "label": "Subscribers" },
+      { "value": "300", "label": "Tasks automated" },
+      { "value": "1", "label": "Video monetized" }
+    ]
+  },
+  {
+    "slug": "reel_4870_month",
+    "title": "My AI Agency Made 4870",
+    "script": "My AI agency made four thousand eight hundred and seventy dollars last month on autopilot. Six agents. Zero humans. Every client served by Claude. The Director finds prospects, the Writer pitches every one, the Builder ships every deliverable. The Closer tracks every invoice and the Analyst finds every upsell. All unattended. It ran two thousand tasks last month without me opening a laptop. Every pitch. Every build. Every invoice. Automated. And it logs every decision so nothing sleeps in the dark. Four thousand eight hundred and seventy dollars. Nineteen clients. Zero employees. All before I woke up. The agents don't sleep. So you shouldn't either. Comment CLAUDE and I'll send you the full six agent stack.",
+    "agents": [
+      { "name": "Director", "role": "Finds fresh prospects", "stat": "19 clients" },
+      { "name": "Writer", "role": "Pitches every one", "stat": "400 pitches" },
+      { "name": "Builder", "role": "Ships every deliverable", "stat": "19 builds" },
+      { "name": "Closer", "role": "Tracks every invoice", "stat": "$4,870" },
+      { "name": "Analyst", "role": "Finds every upsell", "stat": "12 upsells" },
+      { "name": "Publisher", "role": "Posts & grows", "stat": "1 stack" }
+    ],
+    "stats": [
+      { "value": "4870", "label": "Dollars earned" },
+      { "value": "19", "label": "Clients served" },
+      { "value": "0", "label": "Employees hired" },
+      { "value": "2000", "label": "Tasks automated" }
+    ]
+  },
+  {
+    "slug": "reel_bank_access",
+    "title": "I Gave Claude My Bank Account",
+    "script": "I gave Claude access to my bank account and told it to make money. Six agents. Zero humans. Every trade written by Claude. The Analyst scans every market, the Strategist builds every thesis, the Trader places every order. The Risk manager watches every position and the Auditor reconciles every cent. All unattended. It ran nine hundred tasks last quarter without me opening a laptop. Every analysis. Every order. Every audit. Automated. And it logs every decision so nothing sleeps in the dark. Fourteen percent returned. Zero losses. One hundred percent audited. All before I woke up. The agents don't sleep. So you shouldn't either. Comment CLAUDE and I'll send you the full six agent stack.",
+    "agents": [
+      { "name": "Analyst", "role": "Scans every market", "stat": "900 scans" },
+      { "name": "Strategist", "role": "Builds every thesis", "stat": "80 theses" },
+      { "name": "Trader", "role": "Places every order", "stat": "450 orders" },
+      { "name": "Risk", "role": "Watches every position", "stat": "0 losses" },
+      { "name": "Auditor", "role": "Reconciles every cent", "stat": "100%" },
+      { "name": "Publisher", "role": "Posts & grows", "stat": "1 stack" }
+    ],
+    "stats": [
+      { "value": "14", "label": "Percent returned" },
+      { "value": "450", "label": "Orders placed" },
+      { "value": "0", "label": "Losses taken" },
+      { "value": "900", "label": "Tasks automated" }
+    ]
+  }
+]
